@@ -1,0 +1,21 @@
+# Python
+_pycache_/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Django
+*.log
+db.sqlite3
+staticfiles/
+media/
+
+# Environment / Secrets
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
