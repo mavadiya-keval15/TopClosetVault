@@ -1,0 +1,133 @@
+:root {
+    --tcv-dark: #111111;
+    --tcv-ivory: #f8f6f2;
+    --tcv-gold: #b8975a;
+    --tcv-gold-hover: #9f8048;
+    --tcv-muted: #6c6c6c;
+    --tcv-border: #e5e0d8;
+}
+
+body{
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #ffffff;
+    color: var(--tcv-dark);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.brand-serif{
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: 0.08em;
+}
+
+/* Navbar */
+.tcv-navbar{
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--tcv-border);
+    padding: 0.85rem 0;
+}
+
+.tcv-navbar .nav-link{
+    color: var(--tcv-dark);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 500;
+    margin: 0 0.4rem;
+    transition: color 0.2s ease;
+}
+
+.tcv-navbar .nav-link:hover,
+.tcv-navbar .nav-link.active{
+    color: var(--tcv-gold);
+}
+
+/* Button */
+.btn-tcv-dark{
+    background-color: var(--tcv-dark);
+    color: #ffffff;
+    border: 1px solid var(--tcv-dark);
+    border-radius: 0;
+    padding: 0.65rem 1.75rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: all 0.25s ease;
+}
+
+.btn-tcv-outline{
+    background-color: transparent;
+    color: var(--tcv-dark);
+    border: 1px solid var(--tcv-dark);
+    border-radius: 0;
+    padding: 0.65rem 1.75rem;
+    font-size: 0.85trem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: all 0.25s ease;
+}
+
+.btn-tcv-outline:hover{
+    background-color: var(--tcv-dark);
+    color: #ffffff;
+}
+
+/* hero section */
+.tcv-hero{
+    background: linear-gradient(rgba(17, 17, 17, 0.55), rgba(17, 17, 17, 0.55)), url('https://images.unsplace.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    color: #ffffff;
+    padding: 7rem 0;
+}
+
+/* section & cards */
+.bg-ivory{
+    background-color: var(--tcv-ivory);
+}
+
+.tcv-card{
+    border: 1px solid var(--tcv-border);
+    border-radius: 0;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tcv-card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.tcv-badge-auth{
+    background-color: var(--tcv-ivory);
+    color: var(--tcv-gold);
+    border: 1px solid var(--tcv-gold);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.6rem;
+}
+
+.step-number{
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.2rem;
+    color: var(--tcv-gold);
+    line-height: 1;
+}
+
+/* footer */
+.tcv-footer{
+    background-color: var(--tcv-dark);
+    color: #d4d4d4;
+    margin-top: auto;
+    padding: 3.5rem 0 2rem;
+}
+
+.tcv-footer a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.tcv-footer a:hover{
+    color: var(--tcv-gold);
+}

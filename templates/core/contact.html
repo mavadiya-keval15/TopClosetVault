@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% block title %}Contact Us | TopClosetVault{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-ivory border-bottom">
+    <div class="container text-center py-3">
+        <h1 class="brand-serif mb-2">Contact Us</h1>
+        <p class="text-muted mb-0">Reach out for product inquiries, consignment valuations, or client support.</p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-md-5">
+                <h4 class="brand-serif mb-3">Concierge Details</h4>
+                <p class="small text-muted mb-4">Our team responds to most inquiries within one business day.</p>
+                <p class="small mb-2"><i class="bi bi-envelope me-2" style="color:#b8975a;"></i> concierge@topclosetvault.com</p>
+                <p class="small mb-2"><i class="bi bi-telephone me-2" style="color:#b8975a;"></i> +91 98765 43210</p>
+                <p class="small mb-0"><i class="bi bi-clock me-2" style="color:#b8975a;"></i> Monday – Saturday, 10:00 AM – 7:00 PM IST</p>
+            </div>
+            <div class="col-md-7">
+                <form class="p-4 border bg-white" method="post" action="#">
+                    {% csrf_token %}
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label small text-uppercase">Full Name</label>
+                            <input type="text" class="form-control rounded-0" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small text-uppercase">Email Address</label>
+                            <input type="email" class="form-control rounded-0" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small text-uppercase">Subject</label>
+                            <select class="form-select rounded-0">
+                                <option>Product Enquiry</option>
+                                <option>Consignment Valuation</option>
+                                <option>Order Support</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small text-uppercase">Message</label>
+                            <textarea class="form-control rounded-0" rows="4" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-tcv-dark">Send Message</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

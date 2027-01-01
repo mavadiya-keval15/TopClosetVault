@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block title %}About Us | TopClosetVault{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-ivory border-bottom">
+    <div class="container text-center py-3">
+        <h1 class="brand-serif mb-2">About TopClosetVault</h1>
+        <p class="text-muted mx-auto mb-0" style="max-width: 650px;">
+            Built for collectors and conscious luxury lovers who value authenticity, craftsmanship, and circular fashion.
+        </p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-md-6">
+                <h2 class="brand-serif h3 mb-3">Our Authentication Standard</h2>
+                <p class="text-muted">
+                    Every handbag, garment, and accessory listed on TopClosetVault undergoes a rigorous multi-point inspection—checking stitching, hardware engravings, serial codes, leather grain, and brand provenance—before it ever reaches our storefront.
+                </p>
+                <p class="text-muted mb-4">
+                    Whether you are discovering a rare archival piece or giving a pre-loved classic a second life, we make luxury resale transparent and effortless.
+                </p>
+                <a href="{% url 'core:how_consignment_works' %}" class="btn btn-tcv-dark">How Consignment Works</a>
+            </div>
+            <div class="col-md-6">
+                <div class="p-4 bg-ivory border">
+                    <h5 class="brand-serif mb-3">Why Collectors Trust Us</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3 mb-0 small">
+                        <li><i class="bi bi-check2-circle me-2" style="color:#b8975a;"></i>Specialist-led authentication & condition grading</li>
+                        <li><i class="bi bi-check2-circle me-2" style="color:#b8975a;"></i>Transparent valuation and competitive seller payouts</li>
+                        <li><i class="bi bi-check2-circle me-2" style="color:#b8975a;"></i>Secure, insured packaging and tracked delivery</li>
+                        <li><i class="bi bi-check2-circle me-2" style="color:#b8975a;"></i>Dedicated client concierge for sourcing & inquiries</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
