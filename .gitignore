@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment secrets
+.env
+.env.*
+
+# SQLite Database
+db.sqlite3
+db.sqlite3-journal
+
+# User uploaded media
+media/
+
+# IDE
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
